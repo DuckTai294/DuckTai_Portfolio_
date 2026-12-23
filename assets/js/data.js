@@ -56,7 +56,7 @@ window.PORTFOLIO = {
   ],
 
   shortForm: [
-    ['COOLMATE - StoryTelling', 'hcbwGWyXP1Y', 'Sự kiện'],
+    ['COOLMATE - StoryTelling', 'ZCzuIiBmFjo', 'Sự kiện'],
     // ['SỰ KIỆN HYROX - Kevin Bùi', 'wNBnu3s9Idc', 'Sự kiện'],
     ['HYBRID HÀ NỘI', 'ZhsEJIDOwLM', 'Sự kiện'],
     ['Cuộc chiến của những người khoẻ nhất và bền nhất', '7581849884299463943', 'Sự kiện', 'tiktok', 'assets/img/tiktok-1.webp'],
@@ -96,7 +96,7 @@ window.PORTFOLIO = {
       tags: ['Color grading', 'Motion text', 'Sound design']
     },
     {
-      id: 'hcbwGWyXP1Y', format: 'portrait', category: 'Sự kiện',
+      id: 'ZCzuIiBmFjo', format: 'portrait', category: 'Sự kiện',
       title: 'Coolmate — Storytelling',
       client: 'Short-form 9:16',
       brief: 'Kể một câu chuyện thương hiệu trọn vẹn trong vài chục giây, giữ người xem không lướt qua.',
